@@ -1,10 +1,11 @@
 import { Link } from "react-router-dom";
+import logo from "../../assets/images/direct-logo.png";
 
 export default function Navbar() {
   return (
     <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-      <Link to="/" className="text-xl font-bold text-navy">
-        direct
+      <Link to="/">
+        <img src={logo} alt="DIRECT logo" className="h-10 w-auto" />
       </Link>
       <div className="flex gap-2">
         <Link
