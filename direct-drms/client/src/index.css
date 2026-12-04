@@ -8,3 +8,14 @@
   --color-sky: #E9EFFD;
   --color-periwinkle: #c7d4f7;
 }
+
+@utility preview-glow {
+  background-image: linear-gradient(
+    to bottom,
+    rgb(196 196 196 / 0) 7%,
+    rgb(123 189 213 / 0) 11%,
+    #5c79b9 47%,
+    #9db9f6 81%,
+    rgb(217 217 217 / 0) 100%
+  );
+}
