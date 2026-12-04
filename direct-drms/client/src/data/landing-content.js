@@ -1,8 +1,9 @@
 export const landing = {
   hero: {
-    title: "DILG's Integrated Reportorial Compliance & Tracking",
+    titleStart: "DILG's",
+    titleEnd: "Integrated Reportorial Compliance & Tracking",
     subtitle:
-      "An integrated records amanagemenet system that ensures accountability, traceability, and proper retention of official government documents.",
+      "An integrated records managemenet system that ensures accountability, traceability, and proper retention of official government documents.",
   },
   offer: {
     title: "One Place for All Your Documents and Records",

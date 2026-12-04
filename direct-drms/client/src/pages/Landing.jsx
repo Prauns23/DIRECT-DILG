@@ -5,7 +5,7 @@ import Footer from "../components/landing/Footer";
 
 export default function Landing() {
   return (
-    <div className="min-h-screen bg-#ffff text-navy">
+    <div className="min-h-screen bg-sky text-navy">
       <Navbar />
       <Hero />
       <Features />

@@ -9,7 +9,7 @@ export default function Button({ to, variant = "primary", children }) {
   return (
     <Link
       to={to}
-      className={`inline-block rounded-lg px-5 py-3 font-medium transition ${styles[variant]}`}
+      className={`inline-block rounded-lg px-5 py-2 font-medium transition ${styles[variant]}`}
     >
       {children}
     </Link>

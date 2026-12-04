@@ -12,7 +12,7 @@
 @utility preview-glow {
   background-image: linear-gradient(
     to bottom,
-    rgb(196 196 196 / 0) 7%,
+    rgb(196 196 196 / 0) 10%,
     rgb(123 189 213 / 0) 11%,
     #5c79b9 47%,
     #9db9f6 81%,
