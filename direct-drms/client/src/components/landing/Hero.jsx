@@ -8,7 +8,7 @@ export default function Hero() {
 
   return (
     <section className="mx-auto max-w-7xl px-6 py-16">
-      <h1 className="max-w-2xl text-4xl font-bold">
+      <h1 className="max-w-2xl text-4xl font-bold tracking-tighter">
         {titleStart}{" "}
         <img
           src={dilgLogo}
@@ -45,7 +45,7 @@ export default function Hero() {
           <img
             src={dashboardPreview}
             alt="DIRECT dashboard preview"
-            className="h-184 w-auto object-cover object-top pl-32
+            className="h-232 w-auto object-cover object-top pl-8
             pb-24
             "
           />

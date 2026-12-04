@@ -6,10 +6,10 @@ export default function Features() {
   return (
     <section className="bg-navy py-16 text-white">
       <div className="mx-auto max-w-6xl px-6">
-        <h2 className="text-center text-3xl font-bold">{title}</h2>
-        <p className="mt-2 text-center text-white/70">{subtitle}</p>
+        <h2 className="text-center text-3xl font-semibold tracking-tighter">{title}</h2>
+        <p className="mt-2 text-center text-white/70 font-normal text-lg">{subtitle}</p>
 
-        <div className="mt-12 grid items-center gap-8 md:grid-cols-2">
+        <div className="my-24 grid items-center gap-8 md:grid-cols-2">
           {/* Folder illustration goes here later */}
           <div className="h-64 rounded-xl bg-periwinkle/60" />
 

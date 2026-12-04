@@ -3,12 +3,12 @@ export const landing = {
     titleStart: "DILG's",
     titleEnd: "Integrated Reportorial Compliance & Tracking",
     subtitle:
-      "An integrated records managemenet system that ensures accountability, traceability, and proper retention of official government documents.",
+      "An integrated records management system that ensures accountability, traceability, and proper retention of official government documents.",
   },
   offer: {
     title: "One Place for All Your Documents and Records",
     subtitle:
-      "An integrated records management system that ensures accountability, traceability, and proper retention of official government documents.",
+      "Register, route, approve, and archive without leaving the system.",
     quote:
       "Less turnaround time, instant retrieval, fewer lost files, transparent status.",
     items: [
