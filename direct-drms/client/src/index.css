@@ -7,6 +7,9 @@
   --color-navy-light: #3a4f78;
   --color-sky: #E9EFFD;
   --color-periwinkle: #c7d4f7;
+  --color-brand-blue-300: #9db9f6;
+  --color-navy-section: #2d3f5e;
+  --color-navy-card: #2d446d;
 }
 
 @utility preview-glow {

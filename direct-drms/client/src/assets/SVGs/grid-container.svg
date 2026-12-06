@@ -1,0 +1,13 @@
+<svg width="883" height="813" viewBox="0 0 883 813" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="4.5" y="4.5" width="436" height="401.5" stroke="#183058"/>
+<rect x="441.5" y="4.5" width="436" height="401.5" stroke="#183058"/>
+<rect x="441.5" y="407" width="436" height="401.5" stroke="#183058"/>
+<rect x="4.5" y="407" width="436" height="401.5" stroke="#183058"/>
+<rect width="883" height="813" fill="url(#paint0_radial_64_27)"/>
+<defs>
+<radialGradient id="paint0_radial_64_27" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(441.5 406.5) rotate(90) scale(406.5 441.5)">
+<stop offset="0.25" stop-color="#D2E8FA" stop-opacity="0"/>
+<stop offset="1" stop-color="#E9F0FF"/>
+</radialGradient>
+</defs>
+</svg>
