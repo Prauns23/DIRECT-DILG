@@ -29,4 +29,20 @@ export const landing = {
       },
     ],
   },
+  problem: {
+    title: "Paper Trails Shoudn't Mean Paper Chaos",
+    subtitle: "Where document handling slows offices down today.",
+    statements: [
+      {
+        before: "Jumping between apps ",
+        strong: "slows down",
+        after: " execution and breaks context. ",
+      },
+      {
+        before: "Task scattered across calendars, chats, and emails demand a ",
+        strong: "unified system",
+        after: ".",
+      },
+    ],
+  },
 };
