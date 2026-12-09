@@ -45,4 +45,10 @@ export const landing = {
       },
     ],
   },
+  cta: {
+    title: "Start working with ease and clarity",
+    subtitle:
+      "Sign in to get started, or contact your records office for an account.",
+    button: "Get Started",
+  },
 };
