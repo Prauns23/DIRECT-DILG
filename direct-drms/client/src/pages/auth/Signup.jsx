@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import AuthLayout from "../../components/auth/AuthLayout";
 import PasswordField from "../../components/auth/PasswordField";
 import TextField from "../../components/UI/TextField";
 
@@ -36,7 +35,7 @@ export default function SignUp() {
   };
 
   return (
-    <AuthLayout slideStart={1}>
+    <>
       <div className="text-center text-navy-card">
         <h1 className="text-[40px] font-bold tracking-[-0.03em]">Sign up</h1>
         <p className="mt-3 text-xl">
@@ -128,6 +127,6 @@ export default function SignUp() {
           Sign in here
         </Link>
       </p>
-    </AuthLayout>
+    </>
   );
 }

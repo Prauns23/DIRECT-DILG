@@ -1,11 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import { authSlides } from "../../data/auth-slides";
 
 const INTERVAL_MS = 3000;
 
-export default function AuthShowcase({ startAt = 0 }) {
-  const [index, setIndex] = useState(startAt);
+export default function AuthShowcase() {
+  const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
   const count = authSlides.length;
 
@@ -90,29 +89,19 @@ export default function AuthShowcase({ startAt = 0 }) {
         </div>
       </div>
 
-      {/* Click zones: left half = previous, right half = next */}
+      {/* Invisible click zones: left half = previous, right half = next */}
       <button
         type="button"
         aria-label="Previous slide"
         onClick={prev}
-        className="group/prev absolute inset-y-0 left-0 z-10 flex w-1/2 cursor-pointer items-center justify-start pl-6 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-navy-card"
-      >
-        <ChevronLeft
-          size={32}
-          className="text-navy-section opacity-0 transition-opacity group-hover/prev:opacity-60"
-        />
-      </button>
+        className="absolute inset-y-0 left-0 z-10 w-1/2 cursor-pointer p-6 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-navy-card"
+      />
       <button
         type="button"
         aria-label="Next slide"
         onClick={next}
-        className="group/next absolute inset-y-0 right-0 z-10 flex w-1/2 cursor-pointer items-center justify-end pr-6 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-navy-card"
-      >
-        <ChevronRight
-          size={32}
-          className="text-navy-section opacity-0 transition-opacity group-hover/next:opacity-60"
-        />
-      </button>
+        className="absolute inset-y-0 right-0 z-10 w-1/2 cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-navy-card"
+      />
     </aside>
   );
 }

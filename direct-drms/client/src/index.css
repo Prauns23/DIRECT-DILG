@@ -5,7 +5,7 @@
 
   --color-navy: #2c3e5f;
   --color-navy-light: #3a4f78;
-  --color-sky: #E9EFFD;
+  --color-sky: #e9effd;
   --color-periwinkle: #c7d4f7;
   --color-brand-blue-300: #9db9f6;
   --color-navy-section: #2d3f5e;
@@ -39,4 +39,21 @@
     #b9cbf5 38%,
     #b9cbf5 100%
   );
+
+  @layer base {
+    /* Hide Edge's built-in "reveal password" eye so only our toggle shows */
+    input::-ms-reveal,
+    input::-ms-clear {
+      display: none;
+    }
+
+    /* Keep autofilled fields looking like our design */
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus {
+      -webkit-text-fill-color: var(--color-navy-section);
+      box-shadow: 0 0 0 1000px var(--color-field) inset;
+      transition: background-color 9999s ease-in-out 0s;
+    }
+  }
 }
