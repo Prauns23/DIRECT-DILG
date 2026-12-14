@@ -11,6 +11,14 @@
   --color-navy-section: #2d3f5e;
   --color-navy-card: #2d446d;
   --color-navy-button: #43597c;
+
+  --color-panel: #cfd9f2;
+  --color-field: #f4f6ff;
+  --color-field-border: #93979f;
+  --color-field-focus: #325da7;
+  --color-label: #636568;
+  --color-required: #d94637;
+  --color-link: #0046be;
 }
 
 @utility preview-glow {
