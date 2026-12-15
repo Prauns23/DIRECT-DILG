@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Role {
+  id           String        @id @default(cuid())
+  key          String        @unique
+  name         String
+  description  String?
+  isSystem     Boolean       @default(false) @map("is_system")
+  isActive     Boolean       @default(true) @map("is_active")
+  createdAt    DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime      @updatedAt @map("updated_at") @db.Timestamptz(3)
+  userProfiles UserProfile[]
+
+  @@map("roles")
+}
+
+model Position {
+  id           String        @id @default(cuid())
+  key          String        @unique
+  name         String
+  description  String?
+  isActive     Boolean       @default(true) @map("is_active")
+  createdAt    DateTime      @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime      @updatedAt @map("updated_at") @db.Timestamptz(3)
+  userProfiles UserProfile[]
+
+  @@map("positions")
+}
+
+model UserProfile {
+  // UUID copied from auth.users.id; credentials stay in Supabase Auth.
+  id         String    @id @db.Uuid
+  email      String    @unique
+  fullName   String?   @map("full_name")
+  roleId     String?   @map("role_id")
+  positionId String?   @map("position_id")
+  isActive   Boolean   @default(true) @map("is_active")
+  createdAt  DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt  DateTime  @updatedAt @map("updated_at") @db.Timestamptz(3)
+  role       Role?     @relation(fields: [roleId], references: [id], onDelete: SetNull, onUpdate: Cascade)
+  position   Position? @relation(fields: [positionId], references: [id], onDelete: SetNull, onUpdate: Cascade)
+
+  @@index([roleId])
+  @@index([positionId])
+  @@map("user_profiles")
+}
