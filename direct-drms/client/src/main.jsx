@@ -4,11 +4,15 @@ import { BrowserRouter } from "react-router-dom";
 import "@fontsource-variable/inter";
 import "./index.css";
 import App from "./App.jsx";
+import AuthProvider from "./auth/AuthProvider";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
-      <App />
+      {/* Keep auth state available to every page and route. */}
+      <AuthProvider>
+        <App />
+      </AuthProvider>
     </BrowserRouter>
   </StrictMode>,
 );
