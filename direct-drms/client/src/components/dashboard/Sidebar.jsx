@@ -1,13 +1,13 @@
 import { NavLink } from "react-router-dom";
 import {
-  Bell,
-  ChevronDown,
-  Grip,
-  House,
-  LogOut,
-  Settings,
-  ShieldUser,
-} from "lucide-react";
+  ArrowRightOnRectangleIcon,
+  BellIcon,
+  ChevronDownIcon,
+  Cog6ToothIcon,
+  HomeIcon,
+  ShieldCheckIcon,
+  Squares2X2Icon,
+} from "@heroicons/react/24/solid";
 import logo from "../../assets/images/direct-logo-3.png";
 import { useAuth } from "../../auth/useAuth";
 import { initials } from "../../lib/taskUtils";
@@ -27,9 +27,11 @@ function NavItem({ to, icon: Icon, label, chevron = false }) {
         }`
       }
     >
-      <Icon size={24} aria-hidden="true" />
+      <Icon className="size-6" aria-hidden="true" />
       <span className="flex-1">{label}</span>
-      {chevron && <ChevronDown size={16} className="mr-1" aria-hidden="true" />}
+      {chevron && (
+        <ChevronDownIcon className="mr-1 size-4" aria-hidden="true" />
+      )}
     </NavLink>
   );
 }
@@ -42,21 +44,26 @@ export default function Sidebar() {
       <img src={logo} alt="DIRECT" className="ml-0.5 h-9 w-auto self-start" />
 
       <nav aria-label="Main" className="mt-9 flex flex-col gap-2.75">
-        <NavItem to="/dashboard" icon={House} label="Homepage" />
-        <NavItem to="/workspace" icon={Grip} label="Workspace" chevron />
-        <NavItem to="/notifications" icon={Bell} label="Notifications" />
+        <NavItem to="/dashboard" icon={HomeIcon} label="Homepage" />
+        <NavItem
+          to="/workspace"
+          icon={Squares2X2Icon}
+          label="Workspace"
+          chevron
+        />
+        <NavItem to="/notifications" icon={BellIcon} label="Notifications" />
       </nav>
 
       <nav aria-label="Account" className="mt-auto flex flex-col gap-2.75">
         {user.role === "ADMIN" && (
           <NavItem
             to="/controls"
-            icon={ShieldUser}
+            icon={ShieldCheckIcon}
             label="User & Controls"
             chevron
           />
         )}
-        <NavItem to="/settings" icon={Settings} label="Settings" />
+        <NavItem to="/settings" icon={Cog6ToothIcon} label="Settings" />
       </nav>
 
       {/* Profile (the Figma "Log out" popup replaces the direct sign-out later) */}
@@ -78,7 +85,7 @@ export default function Sidebar() {
           aria-label="Log out"
           className="flex size-6 shrink-0 items-center justify-center rounded-[3px] bg-[#f6f6f7] text-navy-button transition hover:bg-white"
         >
-          <LogOut size={18} />
+          <ArrowRightOnRectangleIcon className="size-[18px]" />
         </button>
       </div>
     </aside>

@@ -1,23 +1,23 @@
 import { useEffect, useRef, useState } from "react";
 import {
-  ArrowUpDown,
-  Check,
-  ChevronDown,
-  EllipsisVertical,
-  LayoutGrid,
-  Menu,
-  Search,
-} from "lucide-react";
+  ArrowsUpDownIcon,
+  Bars3Icon,
+  CheckIcon,
+  ChevronDownIcon,
+  EllipsisVerticalIcon,
+  Squares2X2Icon,
+} from "@heroicons/react/24/solid";
+import { MagnifyingGlassIcon } from "@heroicons/react/24/outline";
 import { FILTERS, SORTS } from "../../lib/taskUtils";
 
 const iconButton =
   "flex size-[38px] items-center justify-center rounded-md bg-field text-navy-section transition hover:bg-brand-blue-200/50";
 
 const viewButton = (active) =>
-  `flex h-[38px] w-10 items-center justify-center rounded-md border-[0.8px] text-navy-section transition ${
+  `flex h-[38px] w-10 items-center justify-center rounded-md border-[0.8px] transition-colors ${
     active
-      ? "border-brand-blue-600 bg-brand-blue-200/50"
-      : "border-transparent hover:bg-brand-blue-200/30"
+      ? "border-brand-blue-600 bg-[#c9d8fa] text-navy-section"
+      : "border-transparent text-navy-section/60 hover:bg-[#c9d8fa]/40"
   }`;
 
 function SortMenu({ value, onChange }) {
@@ -49,7 +49,7 @@ function SortMenu({ value, onChange }) {
         onClick={() => setOpen((o) => !o)}
         className={iconButton}
       >
-        <ArrowUpDown size={22} />
+        <ArrowsUpDownIcon className="size-[22px]" />
       </button>
 
       {open && (
@@ -70,7 +70,7 @@ function SortMenu({ value, onChange }) {
                 className="flex w-full items-center justify-between px-3 py-2 text-left text-base font-medium text-navy-section hover:bg-card-head/40"
               >
                 {s.label}
-                {value === s.value && <Check size={16} />}
+                {value === s.value && <CheckIcon className="size-4" />}
               </button>
             </li>
           ))}
@@ -104,7 +104,7 @@ export default function Toolbar({
           onClick={() => onViewChange("list")}
           className={viewButton(view === "list")}
         >
-          <Menu size={24} />
+          <Bars3Icon className="size-6" />
         </button>
         <button
           type="button"
@@ -113,16 +113,15 @@ export default function Toolbar({
           onClick={() => onViewChange("grid")}
           className={viewButton(view === "grid")}
         >
-          <LayoutGrid size={24} />
+          <Squares2X2Icon className="size-6" />
         </button>
       </div>
 
       <div className="ml-auto flex flex-wrap items-center gap-x-5 gap-y-3">
         <label className="relative block w-[197px]">
           <span className="sr-only">Search tasks</span>
-          <Search
-            size={20}
-            className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-navy-section"
+          <MagnifyingGlassIcon
+            className="pointer-events-none absolute top-1/2 left-3 size-5 -translate-y-1/2 text-navy-section"
             aria-hidden="true"
           />
           <input
@@ -147,9 +146,8 @@ export default function Toolbar({
               </option>
             ))}
           </select>
-          <ChevronDown
-            size={16}
-            className="pointer-events-none absolute top-1/2 right-3.5 -translate-y-1/2 text-navy-section"
+          <ChevronDownIcon
+            className="pointer-events-none absolute top-1/2 right-3.5 size-4 -translate-y-1/2 text-navy-section"
             aria-hidden="true"
           />
         </label>
@@ -162,7 +160,7 @@ export default function Toolbar({
             aria-label="More options"
             className={iconButton}
           >
-            <EllipsisVertical size={24} />
+            <EllipsisVerticalIcon className="size-6" />
           </button>
         </div>
       </div>

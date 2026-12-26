@@ -7,7 +7,9 @@
   --color-navy-light: #3a4f78;
   --color-sky: #e9effd;
   --color-periwinkle: #c7d4f7;
+  --color-brand-blue-200: #c9d8fa;
   --color-brand-blue-300: #9db9f6;
+  --color-brand-blue-600: #1f54c8;
   --color-navy-section: #2d3f5e;
   --color-navy-card: #2d446d;
   --color-navy-button: #43597c;
@@ -19,6 +21,16 @@
   --color-label: #636568;
   --color-required: #d94637;
   --color-link: #0046be;
+
+  /* Dashboard */
+  --color-nav-active: #d8dfed;
+  --color-nav-muted: #93979f;
+  --color-card-border: #849ac0;
+  --color-card-head: #bacdee;
+  --color-toolbar-border: #8898bc;
+  --color-desc: #818a9c;
+  --color-ink: #1a2332;
+  --color-caption: #335287;
 }
 
 @utility preview-glow {
@@ -39,33 +51,21 @@
     #b9cbf5 38%,
     #b9cbf5 100%
   );
+}
 
-  @layer base {
-    /* Hide Edge's built-in "reveal password" eye so only our toggle shows */
-    input::-ms-reveal,
-    input::-ms-clear {
-      display: none;
-    }
-
-    /* Keep autofilled fields looking like our design */
-    input:-webkit-autofill,
-    input:-webkit-autofill:hover,
-    input:-webkit-autofill:focus {
-      -webkit-text-fill-color: var(--color-navy-section);
-      box-shadow: 0 0 0 1000px var(--color-field) inset;
-      transition: background-color 9999s ease-in-out 0s;
-    }
+@layer base {
+  /* Hide Edge's built-in "reveal password" eye so only our toggle shows */
+  input::-ms-reveal,
+  input::-ms-clear {
+    display: none;
   }
 
-  @theme {
-    --color-nav-active: #d8dfed;
-    --color-nav-muted: #93979f;
-    --color-card-border: #849ac0;
-    --color-card-head: #bacdee;
-    --color-toolbar-border: #8898bc;
-    --color-desc: #818a9c;
-    --color-ink: #1a2332;
-    --color-caption: #335287;
-    --color-brand-blue-600: #1f54c8;
+  /* Keep autofilled fields looking like our design */
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus {
+    -webkit-text-fill-color: var(--color-navy-section);
+    box-shadow: 0 0 0 1000px var(--color-field) inset;
+    transition: background-color 9999s ease-in-out 0s;
   }
 }

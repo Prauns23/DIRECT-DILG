@@ -33,6 +33,7 @@ export function filterTasks(tasks, { query, filter, userId }) {
     if (filter === "mine") return t.assignees.includes(userId);
     if (filter === "opened") return Boolean(t.lastOpened?.[userId]);
     if (filter === "modified") return t.lastActivityBy !== userId;
+    return true;
   });
 }
 
@@ -63,6 +64,7 @@ export function initials(name = "") {
   return name
     .split(/\s+/)
     .filter(Boolean)
+    .slice (0, 2)
     .map((w) => w[0].toUpperCase())
     .join("");
 }

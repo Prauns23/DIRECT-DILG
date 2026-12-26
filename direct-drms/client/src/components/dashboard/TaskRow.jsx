@@ -1,4 +1,8 @@
-import { CalendarDays, Ellipsis, File } from "lucide-react";
+import {
+  CalendarDaysIcon,
+  DocumentIcon,
+  EllipsisHorizontalIcon,
+} from "@heroicons/react/24/solid";
 import AvatarStack from "./AvatarStack";
 import { formatDate } from "../../lib/taskUtils";
 
@@ -16,7 +20,7 @@ export default function TaskRow({ task, users }) {
         </p>
       </div>
       <span className="flex items-center gap-2 text-base font-semibold text-navy-button/80">
-        <CalendarDays size={20} aria-hidden="true" />
+        <CalendarDaysIcon className="size-5" aria-hidden="true" />
         {formatDate(task.dueDate)}
       </span>
       <div>
@@ -29,7 +33,7 @@ export default function TaskRow({ task, users }) {
         )}
       </div>
       <span className="flex items-center gap-2 text-base font-semibold text-navy-button/80">
-        <File size={20} aria-hidden="true" />
+        <DocumentIcon className="size-5" aria-hidden="true" />
         {task.attachments}{" "}
         {task.attachments === 1 ? "Attachment" : "Attachments"}
       </span>
@@ -38,7 +42,7 @@ export default function TaskRow({ task, users }) {
         aria-label={`Options for ${task.title}`}
         className="justify-self-end text-ink"
       >
-        <Ellipsis size={20} />
+        <EllipsisHorizontalIcon className="size-5" />
       </button>
     </article>
   );
