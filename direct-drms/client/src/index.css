@@ -56,4 +56,16 @@
       transition: background-color 9999s ease-in-out 0s;
     }
   }
+
+  @theme {
+    --color-nav-active: #d8dfed;
+    --color-nav-muted: #93979f;
+    --color-card-border: #849ac0;
+    --color-card-head: #bacdee;
+    --color-toolbar-border: #8898bc;
+    --color-desc: #818a9c;
+    --color-ink: #1a2332;
+    --color-caption: #335287;
+    --color-brand-blue-600: #1f54c8;
+  }
 }
