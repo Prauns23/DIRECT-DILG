@@ -5,3 +5,4 @@ node_modules/
 .next/
 direct-drms/server/src/generated/prisma/
 Chat-recap.md
+docs/
